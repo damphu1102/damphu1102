@@ -1,4 +1,4 @@
-<img src="assets/banner-3d.webp" width="960" alt="Build. — 3D slogan beside a rotating code tile">
+<img src="assets/banner-3d.webp" width="960" alt="Think twice, code once — 3D slogan beside a rotating code tile">
 
 ## Hi, I’m Đàm Phú 👋
 
