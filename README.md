@@ -1,4 +1,4 @@
-<img src="assets/profile-banner.gif" width="960" alt="Đàm Phú · @damphu1102 · Web, Mobile &amp; Automation">
+<img src="assets/banner-3d.webp" width="960" alt="Build. — 3D slogan beside a rotating code tile">
 
 ## Hi, I’m Đàm Phú 👋
 
