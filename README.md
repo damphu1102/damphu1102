@@ -4,8 +4,6 @@
 
 I’m a frontend developer working on web and mobile apps and tools that automate repetitive work.
 
-[Portfolio ↗](https://damphu.ninjaai.vn/)
-
 ---
 
 ## 🧭 Principles
